@@ -1,3 +1,10 @@
+## [1.6.2](https://github.com/DiscordAnalytics/website/compare/v1.6.1...v1.6.2) (2026-12-11)
+
+
+### Bug Fixes
+
+* **particles:** load snow image from R2 CDN ([582f49f](https://github.com/DiscordAnalytics/website/commit/582f49fb4e762a26f47d4e9a4cc71a37d41be2c9))
+
 ## [1.6.1](https://github.com/DiscordAnalytics/website/compare/v1.6.0...v1.6.1) (2026-09-29)
 
 
