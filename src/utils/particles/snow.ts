@@ -21,7 +21,7 @@ export default {
       type: ['image'],
       options: {
         image: {
-          src: '/snow.svg',
+          src: 'https://r2.discordanalytics.xyz/images/snow.svg',
           width: 10,
           height: 10,
           replaceColor: true,
